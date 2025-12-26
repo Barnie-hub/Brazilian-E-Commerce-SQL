@@ -1,0 +1,15 @@
+# SQL Portfolio Project - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Data processing
+pandas>=1.5.0
+
+# Jupyter for interactive notebooks
+jupyter>=1.0.0
+notebook>=6.5.0
+
+# Visualization (optional)
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# SQLite is built-in with Python, no installation needed
